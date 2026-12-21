@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Embedded Hardware-based EIS Analysis with Automated Noise Reduction"
+type: software
+license: MIT
+repository-code: "https://github.com/simicm1987/Embedded-Hardware-based-EIS-Analysis-with-Automated-Noise-Reduction"
+authors:
+  - {family-names: "Simić", given-names: "Mitar"}
+  - {family-names: "Medić", given-names: "Milan"}
+  - {family-names: "Radovanović", given-names: "Milan"}
+  - {family-names: "Risojević", given-names: "Vladimir"}
+  - {family-names: "Bulić", given-names: "Patricio"}
+preferred-citation:
+  type: article
+  title: "Noise Reduction with Recursive Filtering for More Accurate Parameter Identification of Electrochemical Sources and Interfaces"
+  authors:
+    - {family-names: "Simić", given-names: "Mitar"}
+    - {family-names: "Medić", given-names: "Milan"}
+    - {family-names: "Radovanović", given-names: "Milan"}
+    - {family-names: "Risojević", given-names: "Vladimir"}
+    - {family-names: "Bulić", given-names: "Patricio"}
+  journal: "Sensors"
+  year: 2025
+  volume: 25
+  issue: 12
+  start: "3669"
+  doi: "10.3390/s25123669"
